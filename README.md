@@ -3,7 +3,7 @@
 <div align="center"> <a href="https://hits.sh/github.com/putmetorestimnotyourstosave/"><img alt="Hits" src="https://hits.sh/github.com/putmetorestimnotyourstosave.svg?label=%E0%BB%92%EA%92%B0%E0%BE%80%E0%BD%B2%20%CB%B6%3E%20%CB%95%20%3C%CB%B6%EA%92%B1%E0%BE%80%E0%BD%B2%E0%A7%A7&color=fff5fa&labelColor=fbd4e7"/></a>
  
 <div align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FBD4E7&width=435&lines=%22If+you+die%2C+they+forget.%22;%22When+it+rains%2C+you+get+wet.%22;%22If+you+die%2C+no+regrets.%22" alt="Typing SVG" /></a>
-<div align="center"> <img width="500" height="500" alt="Untitled284_20261120052436" src="https://github.com/user-attachments/assets/bcc9601a-e2cc-4c62-8564-caf8c7b8db14" />
+<div align="center"> <img width="500" height="500" alt="Untitled300_20261128080312" src="https://github.com/user-attachments/assets/c789df2d-ae51-41c0-ab09-8faca4e43481" />
  
 <p align="center"> <sub> ${\textsf{\color{#fbd4e7} art⠀:⠀my⠀homegirl⠀ilysm⠀kisses}}$ </sub>
 <p align="center">
